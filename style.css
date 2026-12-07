@@ -17,3 +17,6 @@
 
 /* v1.2.2 compact menu */
 #installWelcome{margin:10px 0;padding:4px 10px;font-size:13px}.installTop,.installBottom{display:flex;align-items:center;justify-content:space-between;gap:6px}.installTop strong{font-weight:500}.installBottom{flex-wrap:wrap;color:#aabccc;font-size:11px}#installLater{background:transparent;border:0;font-size:22px;padding:0 8px;min-width:44px;min-height:44px}#installOpen{padding:0 4px;min-height:44px;font-size:12px}.utilityBar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 8px;border-top:1px solid #253746}.utilityBar .linkButton{font-size:11px;padding:0;min-height:44px;display:inline-flex;align-items:center}.utilityBar span{white-space:nowrap}#offlineStatus:empty{display:none}#why p{margin-bottom:0}
+
+/* v1.2.4 single-row install link */
+#installWelcome{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0;padding:0;border:0;background:transparent;border-radius:0}#installOpen{display:inline-flex;align-items:center;gap:6px;padding:0;min-height:44px;font-size:13px;border:0}#installLater{min-height:44px;min-width:44px;padding:0;background:transparent;border:0;color:#aabccc}#installWelcome+aside[hidden]+p.muted{margin-top:4px}
