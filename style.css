@@ -14,3 +14,6 @@
 
 /* v1.2 optional installation guidance */
 #installWelcome{margin:16px 0;padding:14px;border:1px solid #39576d;border-radius:12px;background:#172a39}#installWelcome p,#installDialog p{font-size:14px;line-height:1.5;color:#aabccc}#installWelcome .linkButton{margin-top:0}#installDialog{width:min(380px,calc(100% - 32px));max-height:calc(100% - 32px);overflow:auto;border:1px solid #456078;border-radius:18px;padding:22px;background:#101923;color:#d5dce2}#installDialog h2{font-size:21px;margin:0 0 12px}#installDialog::backdrop{background:#000a}
+
+/* v1.2.2 compact menu */
+#installWelcome{margin:10px 0;padding:4px 10px;font-size:13px}.installTop,.installBottom{display:flex;align-items:center;justify-content:space-between;gap:6px}.installTop strong{font-weight:500}.installBottom{flex-wrap:wrap;color:#aabccc;font-size:11px}#installLater{background:transparent;border:0;font-size:22px;padding:0 8px;min-width:44px;min-height:44px}#installOpen{padding:0 4px;min-height:44px;font-size:12px}.utilityBar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 8px;border-top:1px solid #253746}.utilityBar .linkButton{font-size:11px;padding:0;min-height:44px;display:inline-flex;align-items:center}.utilityBar span{white-space:nowrap}#offlineStatus:empty{display:none}#why p{margin-bottom:0}
