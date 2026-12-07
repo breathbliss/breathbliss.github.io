@@ -6,7 +6,7 @@ const affirmations=[["May the stillness of tonight bring you peace.", "You do no
 const smooth=x=>{x=Math.max(0,Math.min(1,x));return x*x*(3-2*x)};
 const total=d=>d.reduce((a,b)=>a+b,0);
 function phaseAt(t,d){let cycle=Math.floor(t/total(d)),within=t-cycle*total(d);for(let phase=0;phase<4;phase++){if(d[phase]>0&&within<d[phase])return {cycle,phase,within,duration:d[phase]};within-=d[phase]}return {cycle:cycle+1,phase:0,within:0,duration:d[0]}}
-let selected=1,mode='cycles',choice={minutes:'5',cycles:'10'},custom={minutes:15,cycles:30},state='menu',elapsed=-5,last=0,marker='',frame=0,session=null,ctx=null,voice=null;
+let selected=1,mode='cycles',choice={minutes:'5',cycles:'5'},custom={minutes:15,cycles:30},state='menu',elapsed=-5,last=0,marker='',frame=0,session=null,ctx=null,voice=null;
 const explanations=["Gentle, slow breathing to prepare the body for rest.","Slow, comfortable breathing to support relaxation.","Extended exhalation to ease physical tension.","Slow, balanced breathing to restore calm and steadiness.","Structured breathing to steady attention.","Rhythmic breathing to renew a sense of alertness."];
 function warning(d){return total(d)>20||d[1]>5||d[3]>5||d[0]>10||d[2]>10||total(d)<5?'This rhythm may be demanding. Shorten long phases or holds, or slow a rapid rhythm. Never force breathing. These are comfort reminders, not medical safety limits.':''}
 function showWarning(id,d){let w=warning(d);$(id).textContent=w;$(id).hidden=!w}
