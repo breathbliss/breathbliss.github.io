@@ -29,3 +29,6 @@
 #intentions .intention:nth-child(5){background:#374763}
 #intentions .intention:nth-child(6){background:#2B4D60}
 #intentions .intention{color:#F2F3F4}#intentions .intention small{color:#D1D7DB}#intentions .intention[aria-pressed=true]{border-color:var(--accent)}
+
+/* v1.2.7 quieter duration controls */
+#modes button[aria-pressed=true],#durations button[aria-pressed=true]{background:#243746;border-color:#587083}
